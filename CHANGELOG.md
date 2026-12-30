@@ -2,6 +2,11 @@
 
 Every release's notes on GitHub come from its section here (`## <version> — <date>`), so add one before tagging.
 
+## 0.4.2 — 2026-12-30
+
+- Security updates to the libraries inside the app: `url`, `cookie`, `rustix`, and on Linux `zbus`, `zvariant` and `tao`.
+  Nothing else changes.
+
 ## 0.4.1 — 2026-11-03
 
 - **Quit means quit.** After you quit the buddy from its menu, it no longer comes back when an agent finishes. It
